@@ -1,4 +1,3 @@
-# Testkonzept
 Um die Qualität und Zuverlässigkeit des zu entwickelnden Produkts zu prüfen, sollen Tests durchgeführt werden. 
 
 ## Teststrategie
